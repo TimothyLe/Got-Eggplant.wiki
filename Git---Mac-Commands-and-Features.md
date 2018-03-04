@@ -9,12 +9,13 @@
 Generates graph   
 > `git log --pretty=format:'%h : %s' --graph > log.log`  
   
-Generates no graph  
+&nbsp;&nbsp;&nbsp;Generates no graph  
 > `git log --pretty=format:'%h was %an, %ar, message: %s' > log.log`  
 * [Clone a specific branch from a remote repo](https://stackoverflow.com/questions/1911109/how-to-clone-a-specific-git-branch)  
 Git clone w/ public key setup  
 > `git clone -b my-branch git@github.com:user/myproject.git`  
-Git clone w/o public key setup  
+  
+&nbsp;&nbsp;&nbsp;Git clone w/o public key setup  
 > `git clone -b my-branch https://git@github.com/username/myproject.git`  
 * [Public key setup: public computers might need this](https://gist.github.com/TimothyLe/2364d7dbb055ae0349a1dd054222e4df)  
 * [Rename a Branch on Remote](https://multiplestates.wordpress.com/2015/02/05/rename-a-local-and-remote-branch-in-git/)  
