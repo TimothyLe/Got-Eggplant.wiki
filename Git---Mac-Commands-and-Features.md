@@ -8,6 +8,7 @@
 * [Git logging](https://stackoverflow.com/questions/10063407/git-log-output-log-file)    
 Generates graph   
 > `git log --pretty=format:'%h : %s' --graph > log.log`  
+  
 Generates no graph  
 > `git log --pretty=format:'%h was %an, %ar, message: %s' > log.log`  
 * [Clone a specific branch from a remote repo](https://stackoverflow.com/questions/1911109/how-to-clone-a-specific-git-branch)  
